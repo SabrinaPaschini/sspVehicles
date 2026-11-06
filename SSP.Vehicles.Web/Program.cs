@@ -1,6 +1,7 @@
 using SSP.Vehicles.Web.Data;
 using SSP.Vehicles.Web.Repositories;
 using SSP.Vehicles.Web.Repositories.Interfaces;
+using SSP.Vehicles.Web.Repositories.Interfaces.Customers;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -9,6 +10,7 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddScoped<DapperContext>();
 builder.Services.AddScoped<IVehicleRepository, VehicleRepository>();
 builder.Services.AddScoped<IProviderRepository, ProviderRepository>();
+builder.Services.AddScoped<ICustomerRepository,  CustomerRepository>();
 builder.Services.AddMvc().AddControllersAsServices().AddRazorRuntimeCompilation();
 
 var app = builder.Build();
