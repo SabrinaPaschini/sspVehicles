@@ -37,8 +37,7 @@ public class VehicleRepository : IVehicleRepository
             parameters,
             commandType: CommandType.StoredProcedure
         );
-            
-
+        
         return id;
     }
 

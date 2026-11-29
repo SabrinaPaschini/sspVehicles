@@ -1,0 +1,12 @@
+@model SSP.Vehicles.Web.Models.Customer
+
+<form asp-action="EditCustomer" method="post">
+    <input asp-for="CustomerId" type="hidden" />
+    <input asp-for="Name" placeholder="Nome" />
+    <input asp-for="Email" placeholder="Email" />
+    <input asp-for="Phone" placeholder="Telefone" />
+    <input asp-for="Address" placeholder="Endereço" />
+    <input asp-for="City" placeholder="Cidade" />
+    <button type="submit">Salvar</button>
+    <a asp-action="ListCustomers">Cancelar</a>
+</form>
