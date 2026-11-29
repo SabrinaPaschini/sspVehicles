@@ -30,7 +30,6 @@ body {
   text-align: start;
 }
 
-/* Página inicial */
 .home-page {
   min-height: 100vh;
   margin: 0;
@@ -156,7 +155,6 @@ body {
   .home-car-caption { font-size: 8px; }
 }
 
-/* Páginas internas: mesma identidade visual da Home */
 .app-page {
   min-height: 100vh;
   margin: 0;
@@ -220,6 +218,19 @@ body {
   letter-spacing: -.035em;
 }
 .app-heading p { margin: 0; color: #69827f; font-size: 14px; line-height: 1.6; }
+.app-add-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 22px;
+  padding: 11px 19px;
+  border-radius: 25px;
+  background: #176a64;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+.app-add-link:hover, .app-add-link:focus-visible { background: #104e4a; color: #fff; }
 
 .app-content {
   min-height: 300px;

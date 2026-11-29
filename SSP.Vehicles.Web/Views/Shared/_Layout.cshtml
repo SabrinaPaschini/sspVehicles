@@ -91,6 +91,10 @@
                     <span class="home-eyebrow">GESTÃO SSP VEÍCULOS / @sectionName.ToUpperInvariant()</span>
                     <h1>@title</h1>
                     <p>@description</p>
+                    @if (mode == "list")
+                    {
+                        <a class="app-add-link" asp-controller="@controller" asp-action="@addAction">Novo @item <span aria-hidden="true">→</span></a>
+                    }
                 </div>
                 <div class="app-content">
                     @RenderBody()
