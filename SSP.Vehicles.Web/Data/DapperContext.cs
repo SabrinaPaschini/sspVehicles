@@ -5,7 +5,7 @@ namespace SSP.Vehicles.Web.Data;
 
 public class DapperContext // responsavel por abrir a conexao, ler a conection string...
 {
-    private readonly IConfiguration _configuration;
+    private readonly IConfiguration _configuration; // file 
 
     public DapperContext(IConfiguration configuration)
     {

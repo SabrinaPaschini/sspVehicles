@@ -1,1 +1,55 @@
-﻿<h1>Concessionária SSP</h1>
+@{
+    Layout = "_HomeLayout";
+}
+
+<div class="home-shell">
+    <aside class="home-rail" aria-label="Atalhos">
+        <span class="home-rail-mark" aria-hidden="true"></span>
+        <div class="home-rail-links">
+            <a asp-controller="Home" asp-action="Index" aria-label="Início">⌂</a>
+            <a asp-controller="Vehicles" asp-action="ListVehicles" aria-label="Veículos">◉</a>
+            <a asp-controller="Customer" asp-action="ListCustomers" aria-label="Clientes">◎</a>
+        </div>
+        <span class="home-rail-label">SSP VEÍCULOS</span>
+    </aside>
+
+    <main class="home-stage">
+        <header class="home-header">
+            <a class="home-brand" asp-controller="Home" asp-action="Index" aria-label="SSP Veículos, início">
+                <span class="home-brand-symbol" aria-hidden="true"><i></i><i></i></span>
+                <span>SSP <strong>VEÍCULOS</strong></span>
+            </a>
+
+            <nav class="home-nav" aria-label="Navegação principal">
+                <a class="active" asp-controller="Home" asp-action="Index">Início</a>
+                <a asp-controller="Vehicles" asp-action="ListVehicles">Veículos</a>
+                <a asp-controller="Customer" asp-action="ListCustomers">Clientes</a>
+                <a asp-controller="Provider" asp-action="ListProviders">Fornecedores</a>
+            </nav>
+
+            <a class="home-header-action" asp-controller="Vehicles" asp-action="AddVehicles">Cadastrar veículo <span aria-hidden="true">↗</span></a>
+        </header>
+
+        <section class="home-hero" aria-labelledby="home-title">
+            <div class="home-copy">
+                <span class="home-eyebrow">BEM-VINDO À SSP VEÍCULOS</span>
+                <h1 id="home-title">ENCONTRE O<br /><span>SEU CARRO </span><br /><span>AQUI.</span></h1>
+                <p>Explore nosso estoque e encontre o veículo certo para a sua próxima jornada.</p>
+                <a class="home-cta" asp-controller="Vehicles" asp-action="ListVehicles">Ver veículos <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="home-car-wrap">
+                <img class="home-car" src="~/images/tiida-2012-grafite.png" alt="Nissan Tiida 2012 cinza escuro com rodas grafite e válvulas dos pneus rosas" />
+                <span class="home-car-caption">TIIDA 2012 <span>·</span> CINZA GRAFITE</span>
+            </div>
+
+            <div class="home-dots" aria-hidden="true"><span class="selected"></span><span></span><span></span></div>
+        </section>
+
+        <section class="home-info" aria-label="Destaques">
+            <div><span>EXPLORE</span><strong>Nosso estoque</strong><small>Veículos disponíveis</small></div>
+            <div><span>ENCONTRE</span><strong>Seu próximo carro</strong><small>Opções para você</small></div>
+            <div><span>COMECE</span><strong>Uma nova jornada</strong><small>Com a SSP Veículos</small></div>
+        </section>
+    </main>
+</div>

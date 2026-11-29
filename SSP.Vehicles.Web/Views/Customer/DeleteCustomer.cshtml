@@ -1,0 +1,12 @@
+@model SSP.Vehicles.Web.Models.Customer
+
+<form asp-action="DeleteCustomer" method="post">
+    <input asp-for="CustomerId" type="hidden" />
+    <input readonly="readonly" asp-for="Name" placeholder="Nome" />
+    <input readonly="readonly" asp-for="Email" placeholder="Email" />
+    <input readonly="readonly" asp-for="Phone" placeholder="Telefone" />
+    <input readonly="readonly" asp-for="Address" placeholder="Endereço" />
+    <input readonly="readonly" asp-for="City" placeholder="Cidade" />
+    <button type="submit">Excluir</button>
+    <a asp-action="ListCustomers">Cancelar</a>
+</form>
