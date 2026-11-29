@@ -61,7 +61,7 @@ SSP.Vehicles
 - [x] Banco de dados
 - [x] CRUD de veículos
 - [x] CRUD de fornecedores
-- [ ] CRUD de clientes
+- [x] CRUD de clientes
 - [ ] Integração com a API FIPE
 - [ ] Registro de vendas
 - [ ] Autenticação
